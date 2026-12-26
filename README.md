@@ -52,7 +52,7 @@ npm test
 
 ### 5. Deploy
 1. Create a Supabase Postgres database and run `server/schema.sql` (or let the server auto-create tables on first write).
-2. Deploy to **Render**, **Fly.io**, or **Railway** with `npm install && npm run build` as the build command and `npm start` as the start command.
+2. Deploy to **Render**, **Fly.io**, or **Railway** with `npm install --include=dev && npm run build` as the build command and `npm start` as the start command.
 3. Set `NODE_ENV=production`, `APP_BASE_URL`, `DATABASE_URL`, and optionally `OPENAI_API_KEY` / `GEMINI_API_KEY` and `RESEND_API_KEY`.
 
 ## Decisions (5 Key Trade-offs)

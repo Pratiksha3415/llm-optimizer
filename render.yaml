@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: tokentrim-llm-optimizer
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3-flash-preview
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: DAILY_LLM_SPEND_CAP_USD
+        value: "5.00"
+      - key: MAX_INTAKE_CHARS
+        value: "1500"

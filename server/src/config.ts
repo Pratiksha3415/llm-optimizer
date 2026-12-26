@@ -6,7 +6,11 @@ dotenv.config();
 export const config = {
   port: Number(process.env.PORT ?? 3001),
   nodeEnv: process.env.NODE_ENV ?? 'development',
-  appBaseUrl: (process.env.APP_BASE_URL ?? 'http://localhost:3001').replace(/\/$/, ''),
+  appBaseUrl: (
+    process.env.APP_BASE_URL ??
+    process.env.RENDER_EXTERNAL_URL ??
+    'http://localhost:3001'
+  ).replace(/\/$/, ''),
   clientOrigin: process.env.CLIENT_ORIGIN ?? 'http://localhost:5173',
   databaseUrl: process.env.DATABASE_URL ?? '',
   openaiApiKey: process.env.OPENAI_API_KEY ?? '',
