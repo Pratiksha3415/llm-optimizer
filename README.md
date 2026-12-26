@@ -2,8 +2,8 @@
 
 TokenTrim is a free, zero-login LLM cost audit tool built for engineering leads and founders running production AI workloads. It combines an optional plain-English AI intake parser with a 100% deterministic cost engine across 6 providers (OpenAI, Anthropic, Google Gemini, Mistral, DeepSeek, and Groq) to uncover real monthly and annual savings from model right-sizing, prompt caching, batching, routing, and Meterline committed capacity.
 
-**Live Deployed URL:** `[TODO: Add deployed Render / Vercel / Fly.io URL after deployment]`  
-**Demo Video:** `[TODO: Add 2-minute Loom / YouTube demo link]`
+**Live Deployed URL:** https://tokentrim-llm-optimizer.onrender.com
+**Demo Video:** https://www.loom.com/share/13aaf2b2643c4434ab18ad4dc689fff8
 
 ## Screenshots
 
