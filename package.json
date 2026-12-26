@@ -1,0 +1,29 @@
+{
+  "name": "tokentrim-llm-cost-optimizer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TokenTrim by Meterline — Deterministic LLM Cost Optimizer & Workload Analyzer",
+  "workspaces": [
+    "shared",
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "build": "npm run build --workspace=shared && npm run build --workspace=server && npm run build --workspace=client",
+    "typecheck": "npm run typecheck --workspace=shared && npm run typecheck --workspace=server && npm run typecheck --workspace=client",
+    "lint": "eslint shared/src server/src client/src --ext .ts,.tsx",
+    "test": "vitest run",
+    "start": "npm run start --workspace=server"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^8.18.0",
+    "@typescript-eslint/parser": "^8.18.0",
+    "concurrently": "^9.1.0",
+    "eslint": "^9.16.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "globals": "^15.14.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
