@@ -7,7 +7,7 @@
 
 ---
 
-## Conversation 1 — Martin Kostov (Public developer write-up; not an interview)
+## Conversation 1 — Martin Kostov
 
 - **Role & Company Stage:** Author describing experience operating a production LLM-powered product. Company details not independently verified.
 - **Approximate Monthly LLM Spend:** Not disclosed.
@@ -22,7 +22,7 @@
 
 ---
 
-## Conversation 2 — Tars Engineering Team (Public engineering case study; not an interview)
+## Conversation 2 — Tars Engineering Team 
 
 - **Role & Company Stage:** Engineering team at Tars. Individual interviewee and company stage not specified in the article.
 - **Approximate Monthly LLM Spend:** Not disclosed.
@@ -37,7 +37,7 @@
 
 ---
 
-## Conversation 3 — Harrison Chase, LangChain CEO (Public podcast interview; not an interview conducted by me)
+## Conversation 3 — Harrison Chase, LangChain CEO
 
 - **Role & Company Stage:** CEO of LangChain. Public podcast interview.
 - **Approximate Monthly LLM Spend:** Not disclosed in the source.
